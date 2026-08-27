@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "selectionRule": "Use 3–4 individual references: density match, palette match, contrasting archive grammar, optional hatch balance.",
+  "references": [
+    {"file": "reference-01-night-moon.png", "poem": "床前明月光，疑是地上霜。", "traits": ["warm", "yellow", "brick", "dense", "motif-fragments"]},
+    {"file": "reference-02-fire-spring.png", "poem": "野火烧不尽，春风吹又生。", "traits": ["green", "brick", "yellow", "dense"]},
+    {"file": "reference-03-moon-water.png", "poem": "明月松间照，清泉石上流。", "traits": ["cool", "water", "green", "blue", "dense"]},
+    {"file": "reference-04-frontier.png", "poem": "大漠孤烟直，长河落日圆。", "traits": ["frontier", "earth", "brick", "dense"]},
+    {"file": "reference-05-autumn-night.png", "poem": "月落乌啼霜满天，江枫渔火对愁眠。", "traits": ["night", "autumn", "blue", "yellow", "hatch"]},
+    {"file": "reference-06-water-spring.png", "poem": "欲把西湖比西子，淡妆浓抹总相宜。", "traits": ["water", "spring", "green", "blue", "mixed"]},
+    {"file": "reference-07-dense-growth.png", "poem": "离离原上草，一岁一枯荣。", "traits": ["very-dense", "green", "dark", "micro-detail"]},
+    {"file": "reference-08-quiet-autumn.png", "poem": "空山新雨后，天气晚来秋。", "traits": ["quiet", "yellow", "green", "paper-gaps"]},
+    {"file": "reference-09-longing-purple.png", "poem": "举头望明月，低头思故乡。", "traits": ["longing", "purple", "warm", "mixed"]},
+    {"file": "reference-10-waterfall-blue.png", "poem": "飞流直下三千尺，疑是银河落九天。", "traits": ["water", "night", "blue", "high-motion"]},
+    {"file": "reference-11-abstract-signal.png", "poem": "欲穷千里目，更上一层楼。", "traits": ["abstract", "multicolour", "balanced"]},
+    {"file": "reference-12-dawn-earth.png", "poem": "锄禾日当午，汗滴禾下土。", "traits": ["dawn", "earth", "yellow", "brick", "dense"]}
+  ]
+}

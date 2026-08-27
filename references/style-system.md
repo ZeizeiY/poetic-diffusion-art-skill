@@ -8,14 +8,14 @@ The reference assets in this skill are representative final frames from that col
 
 ## Image grammar
 
-The work is a dense computational palimpsest on a warm, nearly white paper field. It combines:
+The work is a dense computational palimpsest on a flat, nearly white digital field. It is not a simulation of paper grain, canvas, textile, or aged print. It combines:
 
 - solid, irregular right-angled colour blocks;
 - sparse black or coloured hatch fields;
 - nested rectangular frames and partial corners;
 - short rails, stepped bars, grids, barcode lines, weave fragments, and small square interruptions;
-- white paper gaps that remain locally visible without making the overall canvas empty;
-- one to three block-built semantic anchors introduced late.
+- near-white gaps that remain locally visible without making the overall canvas empty;
+- zero to two partly hidden block-built semantic fragments introduced late.
 
 The final frame must preserve contradictory states at once: noise and intention, opacity and openness, archive and computation, legibility and incomplete resolution. It should feel accumulated, not composed from a clean icon library.
 
@@ -25,13 +25,13 @@ The final frame must preserve contradictory states at once: noise and intention,
 2. **Perturb + mask:** overlapping hatches, frames, abrupt occlusions, local erasure, conflicting scales.
 3. **Reconstruct + echo:** repeated structural fragments return with offsets; colour families become visible.
 4. **Overlap + reveal:** clearer spatial clusters and partial semantic echoes emerge without removing earlier traces.
-5. **Resolve + retain:** one to three readable poem motifs become stronger, while background noise, masks, and interruptions remain visible.
+5. **Resolve + retain:** zero to two optional poem fragments may become stronger, while background noise, masks, and interruptions remain visible.
 
 For motion, do not divide these into clean sequential wipes. Each pass should begin before the prior one finishes.
 
 ## Background balance
 
-`solid` means filled archive-like colour blocks. `sparse` means line, hatch, frame, and open textures. Both must always appear.
+`solid` means filled archive-like colour blocks. `sparse` means line, hatch, frame, and open textures. Both must always appear. These ratios describe module types, not total canvas occupancy. The measured archive normally occupies 82–90% of the full frame.
 
 | Theme | Solid | Sparse | Local tint strength |
 |---|---:|---:|---:|
@@ -48,11 +48,28 @@ For motion, do not divide these into clean sequential wipes. Each pass should be
 | solitude | 0.58 | 0.42 | 0.28 |
 | frontier | 0.82 | 0.18 | 0.48 |
 
-When two themes are active, blend 74% primary with 26% secondary. Local tint is a weak event on selected modules, not a whole-frame filter.
+When two themes are active, blend 74% primary with 26% secondary. Local tint is a weak event on selected modules, not a whole-frame filter. Every theme sits on the shared archive palette below.
+
+## Shared archive palette
+
+Keep the shared palette on 65–75% of colour-bearing modules in every image:
+
+| Role | RGB | Hex |
+|---|---|---|
+| mineral yellow | 210,180,66 | `#D2B442` |
+| archive green | 65,122,82 | `#417A52` |
+| deep signal green | 43,116,82 | `#2B7452` |
+| sage | 130,149,120 | `#829578` |
+| muted brick | 170,111,81 | `#AA6F51` |
+| oxide red | 141,81,68 | `#8D5144` |
+| warm grey | 116,110,95 | `#746E5F` |
+| charcoal | 31,40,33 | `#1F2821` |
+
+Theme colours may bias 25–35% of modules. They must not replace the shared palette or produce a global colour cast.
 
 ## Palette roles
 
-Use the six colours by role and proportion, not as equal swatches. RGB values are authoritative.
+Use the six theme colours locally by role and proportion, not as equal full-frame swatches. RGB values are authoritative for the theme-biased 25–35% of modules only.
 
 | Theme | Paper | Ink | Primary | Secondary | Accent | Soft |
 |---|---|---|---|---|---|---|
@@ -69,7 +86,7 @@ Use the six colours by role and proportion, not as equal swatches. RGB values ar
 | frontier / 边塞土红 | 247,243,234 | 54,46,38 | 139,75,52 | 105,105,77 | 42,92,109 | 196,175,137 |
 | abstract / 原作信号色 | 248,247,242 | 39,42,40 | 49,119,76 | 179,104,102 | 211,190,88 | 133,163,142 |
 
-Keep ink around 6–13% of colour-bearing modules. Avoid letting black hatches dominate the field.
+Keep near-black around 12–18% of the full frame, mainly as short hatches, partial frames, and broken rails. Avoid both black slabs and near-total removal of ink structure.
 
 ## Theme recognition
 
@@ -87,13 +104,15 @@ Keep ink around 6–13% of colour-bearing modules. Avoid letting black hatches d
 
 Choose at most two themes. If no theme is clear, use abstract rather than inventing a story.
 
+Theme recognition is weighted rather than based on raw character counts. Strong concrete cues such as 月、雪、江、春、漠、关、秦、汉 outweigh ambiguous light or motion characters such as 明、光、日、落、野. Phrase bonuses resolve common poetic combinations: 明月 favours night, 寒江 favours water/winter, 落日 favours dawn-light, and 大漠／边关／长征 favour frontier. This prevents a single ambiguous character from replacing the poem's dominant image system.
+
 ## Semantic anchors
 
-Semantic anchors should be recognizable only after attention: a crescent assembled from rectangular pixels, a river as offset horizontal bands, a mountain as stepped strata, a bird as an angular flight trace, a boat as a shallow block hull, a flower as clustered square petals, or a window as nested incomplete frames.
+Semantic fragments are optional and should be recognizable only after attention: a crescent assembled from separated rectangular pixels, a river as offset horizontal bands, a mountain as interrupted stepped strata, a bird as an angular flight trace, a boat as a shallow broken block hull, or a flower as scattered square petals.
 
 Do not use literal SVG clip-art, cartoon characters, readable Chinese glyph skeletons, emojis, faces, or smooth circles. The background must never become a repeated symbol field.
 
-Semantic anchors together should occupy no more than 12% of the frame; each anchor should remain below 5%. A moon is a broken rectangular crescent fragment, never a large disc. Keep the composition all-over and non-perspectival: no skyline, buildings, horizon, landscape, room, or foreground/background split. Preserve warm paper as 8–18% distributed gaps, never as a coloured full-frame ground.
+Semantic fragments together should occupy no more than 8% of the frame; each should remain below 3%. A moon is a broken rectangular crescent fragment, never a large disc. Keep the composition all-over and non-perspectival: no skyline, buildings, horizon, landscape, room, or foreground/background split. Preserve the flat near-white field as 11–16% distributed gaps and a narrow irregular outer edge, never as a coloured full-frame ground.
 
 ## Reference asset map
 
@@ -103,5 +122,11 @@ Semantic anchors together should occupy no more than 12% of the frame; each anch
 - `reference-04-frontier.png`: earth-red frontier density and horizon pressure.
 - `reference-05-autumn-night.png`: colder layered night/autumn interaction.
 - `reference-06-water-spring.png`: softer water/spring balance.
+- `reference-07-dense-growth.png`: highest-density dark/green micro-detail.
+- `reference-08-quiet-autumn.png`: quieter yellow/green balance and distributed gaps.
+- `reference-09-longing-purple.png`: purple/warm longing variation without losing the base palette.
+- `reference-10-waterfall-blue.png`: high-motion blue/water variation with dense archive structure.
+- `reference-11-abstract-signal.png`: theme-neutral multicolour balance.
+- `reference-12-dawn-earth.png`: warm dawn/earth balance with strong yellow and brick.
 
-Use two to four references per static generation. Preserve their shared grammar while deriving composition from the new poem and deterministic seed.
+Use three to four individual references per static generation, guided by `assets/reference-index.json`. Preserve their shared grammar while deriving composition from the new poem and deterministic seed. A contact sheet may support visual QA but must not be the only conditioning image.
