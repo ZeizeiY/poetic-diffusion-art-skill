@@ -1,0 +1,3 @@
+interface:
+  display_name: "Poetic Diffusion Art"
+  short_description: "Generate reproducible poetic pixel-diffusion art and motion prompts"
